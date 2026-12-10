@@ -1,0 +1,31 @@
+# Build output
+build/
+bin/
+obj/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+chip8
+
+# Debug files
+*.dSYM/
+*.pdb
+*.ilk
+core
+vgcore.*
+
+# ROMs are kept out of the repo
+roms/*
+!roms/.gitkeep
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
